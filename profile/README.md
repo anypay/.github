@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Website-www.anypayx.com-00AB55?style=for-the-badge&labelColor=161C24" alt="Website" /></a>
-  <a href="https://www.anypayx.com/docs"><img src="https://img.shields.io/badge/Docs-Developer%20Guides-00AB55?style=for-the-badge&labelColor=161C24" alt="Docs" /></a>
-  <a href="https://api.anypayx.com/api"><img src="https://img.shields.io/badge/API-OpenAPI%20Spec-00AB55?style=for-the-badge&labelColor=161C24" alt="API" /></a>
-  <a href="https://github.com/anypay"><img src="https://img.shields.io/badge/Repositories-122-00AB55?style=for-the-badge&labelColor=161C24" alt="Repositories" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Website-www.anypayx.com-0077C0?style=for-the-badge&labelColor=161616" alt="Website" /></a>
+  <a href="https://www.anypayx.com/docs"><img src="https://img.shields.io/badge/Docs-Developer%20Guides-0077C0?style=for-the-badge&labelColor=161616" alt="Docs" /></a>
+  <a href="https://api.anypayx.com/api"><img src="https://img.shields.io/badge/API-OpenAPI%20Spec-0077C0?style=for-the-badge&labelColor=161616" alt="API" /></a>
+  <a href="https://github.com/anypay"><img src="https://img.shields.io/badge/Repositories-122-0077C0?style=for-the-badge&labelColor=161616" alt="Repositories" /></a>
 </p>
 
 <p align="center">
@@ -204,7 +204,7 @@ Anypay currently supports payment acceptance and settlement on **Bitcoin (BTC), 
 
 <p align="center">
   <a href="https://www.anypayx.com">
-    <img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" />
+    <img src="./assets/logo.svg" alt="Anypay" width="56" />
   </a><br/>
   <sub><strong>Bitcoin &amp; Stablecoin Payments For Business</strong><br/>
   <a href="https://www.anypayx.com">www.anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a> · <a href="https://github.com/anypay">GitHub</a></sub>
